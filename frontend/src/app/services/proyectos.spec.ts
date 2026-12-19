@@ -13,7 +13,7 @@ describe('Servicio Proyectos', () => {
   let service: Proyectos;
   let httpMock: HttpTestingController;
 
-  const apiUrl = 'http://127.0.0.1:8000/api';
+  const apiUrl = '/api';
 
   beforeEach(() => {
     TestBed.configureTestingModule({

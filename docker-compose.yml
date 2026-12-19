@@ -1,0 +1,20 @@
+
+services:
+  backend:
+    build: ./backend
+    environment:
+      SQLITE_PATH: /data/db.sqlite3
+    volumes:
+      - freeworks_data:/data
+    ports:
+      - "127.0.0.1:8000:8000"
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "127.0.0.1:8080:80"
+    depends_on:
+      - backend
+
+volumes:
+  freeworks_data:
