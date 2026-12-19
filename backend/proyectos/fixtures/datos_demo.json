@@ -1,0 +1,210 @@
+[
+{
+    "model": "proyectos.cliente",
+    "pk": 1,
+    "fields": {
+        "nombre": "TecnoSur",
+        "correo": "contacto@tecnosur.example"
+    }
+},
+{
+    "model": "proyectos.cliente",
+    "pk": 2,
+    "fields": {
+        "nombre": "Comercial Nova",
+        "correo": "contacto@nova.example"
+    }
+},
+{
+    "model": "proyectos.cliente",
+    "pk": 3,
+    "fields": {
+        "nombre": "Studio Creativo",
+        "correo": "contacto@studio.example"
+    }
+},
+{
+    "model": "proyectos.proyecto",
+    "pk": 1,
+    "fields": {
+        "cliente": 1,
+        "nombre": "Sitio web corporativo",
+        "descripcion": "Diseño y desarrollo de un sitio web corporativo.",
+        "fecha_inicio": "2026-12-01",
+        "fecha_entrega": "2026-12-30",
+        "estado": "EN_PROGRESO",
+        "prioridad": "ALTA"
+    }
+},
+{
+    "model": "proyectos.proyecto",
+    "pk": 2,
+    "fields": {
+        "cliente": 2,
+        "nombre": "Tienda online",
+        "descripcion": "Desarrollo de una plataforma de comercio electrónico.",
+        "fecha_inicio": "2026-11-20",
+        "fecha_entrega": "2026-12-10",
+        "estado": "ATRASADO",
+        "prioridad": "ALTA"
+    }
+},
+{
+    "model": "proyectos.proyecto",
+    "pk": 3,
+    "fields": {
+        "cliente": 3,
+        "nombre": "Identidad visual",
+        "descripcion": "Diseño de logotipo y manual de identidad corporativa.",
+        "fecha_inicio": "2026-12-01",
+        "fecha_entrega": "2026-12-15",
+        "estado": "FINALIZADO",
+        "prioridad": "BAJA"
+    }
+},
+{
+    "model": "proyectos.proyecto",
+    "pk": 4,
+    "fields": {
+        "cliente": 1,
+        "nombre": "Aplicación móvil",
+        "descripcion": "Diseño y desarrollo de una aplicación móvil para clientes.",
+        "fecha_inicio": "2026-12-22",
+        "fecha_entrega": "2027-01-30",
+        "estado": "PENDIENTE",
+        "prioridad": "MEDIA"
+    }
+},
+{
+    "model": "proyectos.entregable",
+    "pk": 1,
+    "fields": {
+        "proyecto": 1,
+        "nombre": "Diseño de interfaz",
+        "descripcion": "Diseño de la interfaz del sitio.",
+        "fecha_entrega": "2026-12-10",
+        "archivo_simulado": "diseno.pdf",
+        "entregado": true
+    }
+},
+{
+    "model": "proyectos.entregable",
+    "pk": 2,
+    "fields": {
+        "proyecto": 1,
+        "nombre": "Desarrollo web",
+        "descripcion": "Programación del sitio web.",
+        "fecha_entrega": "2026-12-28",
+        "archivo_simulado": "desarrollo.zip",
+        "entregado": false
+    }
+},
+{
+    "model": "proyectos.entregable",
+    "pk": 3,
+    "fields": {
+        "proyecto": 2,
+        "nombre": "Catálogo de productos",
+        "descripcion": "Implementación del catálogo.",
+        "fecha_entrega": "2026-12-01",
+        "archivo_simulado": "catalogo.pdf",
+        "entregado": true
+    }
+},
+{
+    "model": "proyectos.entregable",
+    "pk": 4,
+    "fields": {
+        "proyecto": 2,
+        "nombre": "Carrito de compras",
+        "descripcion": "Desarrollo del carrito de compras.",
+        "fecha_entrega": "2026-12-10",
+        "archivo_simulado": "carrito.zip",
+        "entregado": false
+    }
+},
+{
+    "model": "proyectos.entregable",
+    "pk": 5,
+    "fields": {
+        "proyecto": 3,
+        "nombre": "Diseño de logotipo",
+        "descripcion": "Creación del logotipo corporativo.",
+        "fecha_entrega": "2026-12-08",
+        "archivo_simulado": "logo.png",
+        "entregado": true
+    }
+},
+{
+    "model": "proyectos.entregable",
+    "pk": 6,
+    "fields": {
+        "proyecto": 3,
+        "nombre": "Manual de marca",
+        "descripcion": "Elaboración del manual de identidad.",
+        "fecha_entrega": "2026-12-15",
+        "archivo_simulado": "manual.pdf",
+        "entregado": true
+    }
+},
+{
+    "model": "proyectos.entregable",
+    "pk": 7,
+    "fields": {
+        "proyecto": 4,
+        "nombre": "Prototipo móvil",
+        "descripcion": "Diseño del prototipo inicial.",
+        "fecha_entrega": "2027-01-05",
+        "archivo_simulado": "prototipo.pdf",
+        "entregado": false
+    }
+},
+{
+    "model": "proyectos.entregable",
+    "pk": 8,
+    "fields": {
+        "proyecto": 4,
+        "nombre": "Desarrollo de aplicación",
+        "descripcion": "Programación de la aplicación móvil.",
+        "fecha_entrega": "2027-01-30",
+        "archivo_simulado": "aplicacion.zip",
+        "entregado": false
+    }
+},
+{
+    "model": "proyectos.comentario",
+    "pk": 1,
+    "fields": {
+        "proyecto": 1,
+        "mensaje": "El diseño de la interfaz cumple con nuestras expectativas. Aprobamos continuar con el desarrollo.",
+        "fecha_creacion": "2026-12-19T02:30:30.583Z"
+    }
+},
+{
+    "model": "proyectos.comentario",
+    "pk": 2,
+    "fields": {
+        "proyecto": 2,
+        "mensaje": "Solicitamos una actualización sobre el estado del carrito de compras, debido al retraso en la entrega.",
+        "fecha_creacion": "2026-12-19T02:30:39.096Z"
+    }
+},
+{
+    "model": "proyectos.comentario",
+    "pk": 3,
+    "fields": {
+        "proyecto": 3,
+        "mensaje": "Estamos conformes con el logotipo y el manual de marca. Aprobamos la entrega final.",
+        "fecha_creacion": "2026-12-19T02:30:49.463Z"
+    }
+},
+{
+    "model": "proyectos.comentario",
+    "pk": 4,
+    "fields": {
+        "proyecto": 4,
+        "mensaje": "Quedamos a la espera de la presentación del prototipo inicial.",
+        "fecha_creacion": "2026-12-19T02:31:08.057Z"
+    }
+}
+]
