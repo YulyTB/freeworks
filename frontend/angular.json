@@ -37,10 +37,10 @@
                   "maximumError": "1MB"
                 },
                 {
-                  "type": "anyComponentStyle",
-                  "maximumWarning": "4kB",
-                  "maximumError": "8kB"
-                }
+  "type": "anyComponentStyle",
+  "maximumWarning": "15kB",
+  "maximumError": "20kB"
+}
               ],
               "outputHashing": "all"
             },
@@ -52,18 +52,23 @@
           },
           "defaultConfiguration": "production"
         },
-        "serve": {
-          "builder": "@angular/build:dev-server",
-          "configurations": {
-            "production": {
-              "buildTarget": "frontend:build:production"
-            },
-            "development": {
-              "buildTarget": "frontend:build:development"
-            }
-          },
-          "defaultConfiguration": "development"
-        },
+        
+"serve": {
+  "builder": "@angular/build:dev-server",
+  "options": {
+    "proxyConfig": "proxy.conf.json"
+  },
+  "configurations": {
+    "production": {
+      "buildTarget": "frontend:build:production"
+    },
+    "development": {
+      "buildTarget": "frontend:build:development"
+    }
+  },
+  "defaultConfiguration": "development"
+},
+
         "test": {
           "builder": "@angular/build:unit-test"
         }

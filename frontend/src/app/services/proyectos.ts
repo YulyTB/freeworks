@@ -10,7 +10,7 @@ export class Proyectos {
 
   private http = inject(HttpClient);
 
-  private apiUrl = 'http://127.0.0.1:8000/api';
+  private apiUrl = '/api';
 
   // Obtener proyectos con filtros y busqueda
   obtenerProyectos(
