@@ -1,0 +1,35 @@
+# macOS
+.DS_Store
+
+# Python y Django
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+db.sqlite3
+media/
+staticfiles/
+
+# Angular y Node.js
+node_modules/
+dist/
+.angular/
+coverage/
+npm-debug.log*
+
+# Variables de entorno y credenciales
+.env
+.env.*
+!.env.example
+
+# Editores de código
+.vscode/
+.idea/
+
+# Docker
+docker-compose.override.yml
+
+# Archivos temporales
+*.log
+*.tmp
